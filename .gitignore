@@ -1,0 +1,18 @@
+# Backend
+backend/target/
+backend/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vs/
+*.iml
+
+# Temp / report
+.DS_Store
+Thumbs.db
+~$*
+*.docx

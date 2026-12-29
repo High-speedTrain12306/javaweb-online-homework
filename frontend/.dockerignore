@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.idea/
+.vs/
+*.iml
+npm-debug.log*
